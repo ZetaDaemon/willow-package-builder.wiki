@@ -96,4 +96,4 @@ willow-package-builder --help
 Use the hyphenated command `willow-package-builder`; the Python module is named `willow_package_builder`.
 
 # Usage
-See USAGE for package setup and object definitions.
+See [[Usage]] for package setup and object definitions.
